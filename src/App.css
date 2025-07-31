@@ -1,0 +1,165 @@
+/* Base Reset */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+h3 {
+  font-size: 1.4rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+  background-color: #ffffff;
+  padding: 10px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+nav a {
+  color: #333;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #0077cc;
+}
+
+/* Quiz and Result Boxes */
+.quiz-box,
+.result-box {
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+  transition: 0.3s;
+}
+
+/* Quiz Options */
+.option-btn {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.option-btn:hover {
+  background-color: #d0e8ff;
+  transform: scale(1.02);
+}
+
+/* Result Styling */
+.result-box {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+/* Images */
+.image-section {
+  margin-top: 20px;
+}
+
+.quiz-image,
+.image-section img {
+  max-width: 50%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* About Page List Styling */
+.about-content ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.about-content li {
+  font-size: 1.05rem;
+  margin: 8px 0;
+}
+
+/* Responsive Enhancements */
+@media (max-width: 600px) {
+  .quiz-image,
+  .image-section img {
+    max-width: 90%;
+  }
+
+  .option-btn {
+    width: 100%;
+  }
+}
+/* Footer */
+footer {
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6c757d;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+} 
+/* Action Buttons */
+.action-btn {
+  display: inline-block;
+  margin: 15px 10px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #798edb;
+  color: white;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.action-btn:hover {
+  background-color: #798edb;
+  transform: scale(1.05);
+}
+
